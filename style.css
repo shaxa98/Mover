@@ -1,0 +1,20 @@
+body {
+  display: flex;
+  justify-content: center;
+}
+.Mover {
+  width: 60vw;
+  height: 1000vh;
+  background-color: rgb(254, 246, 236);
+}
+.Navbar {
+  display: flex;
+}
+.logo {
+  width: 12vw;
+  height: 7vh;
+  background-image: url(./Logo.png);
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
