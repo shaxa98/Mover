@@ -3,7 +3,7 @@ body {
   justify-content: center;
 }
 .Mover {
-  width: 60vw;
+  width: 65vw;
   height: 1000vh;
   background-color: rgb(254, 246, 236);
 }
@@ -58,8 +58,8 @@ body {
 }
 .buttons {
   width: 100%;
-  height: 3vh;
-  background-color: aquamarine;
+  height: 5vh;
+  background-color: rgb(64, 69, 67);
 }
 .Navbar div {
   margin-top: 0.3vh;
