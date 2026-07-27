@@ -90,16 +90,21 @@ body {
 }
 .duble {
   display: flex;
+  justify-content: center;
 }
 .banner1 {
   width: 20vw;
   height: 25vh;
-  background-color: black;
+  background-image: url(./01.png);
+  background-repeat: no-repeat;
+  background-size: contain;
   margin: 3vh;
 }
 .banner2 {
   width: 20vw;
   height: 25vh;
-  background-color: black;
+  background-image: url(./02.png);
+  background-repeat: no-repeat;
+  background-size: contain;
   margin: 3vh;
 }
