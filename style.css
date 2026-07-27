@@ -58,10 +58,18 @@ body {
 }
 .buttons {
   width: 100%;
-  height: 5vh;
+  height: 6vh;
   background-color: rgb(64, 69, 67);
+  display: flex;
+  align-self: center;
+  justify-content: center;
 }
 .Navbar div {
   margin-top: 0.3vh;
   margin: 0.5vw;
+}
+.buttons a {
+  text-decoration: none;
+  color: white;
+  margin: 2vh;
 }
