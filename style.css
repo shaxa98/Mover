@@ -73,3 +73,22 @@ body {
   color: white;
   margin: 2vh;
 }
+.asosiy {
+  width: 100%;
+  height: 100%;
+  display: flex;
+}
+.chap {
+  width: 75%;
+  height: 100%;
+}
+.rost {
+  width: 25%;
+  height: 100%;
+  background-color: rgb(195, 55, 55);
+}
+.banner1 {
+  width: 45%;
+  height: 10%;
+  background-color: blue;
+}
