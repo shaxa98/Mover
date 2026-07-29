@@ -94,17 +94,55 @@ body {
 }
 .banner1 {
   width: 20vw;
-  height: 25vh;
-  background-image: url(./01.png);
+  height: 30vh;
   background-repeat: no-repeat;
   background-size: contain;
   margin: 3vh;
 }
+.Rasm1 {
+  width: 100%;
+  height: 70%;
+  background-image: url(./01.png);
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+.kururug {
+  width: 5vw;
+  height: 5vw;
+  border-radius: 150px;
+  background-image: url(./Kurugcha.png);
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+.banner1 div {
+  display: flex;
+  align-items: center;
+  font-size: 1vh;
+}
 .banner2 {
   width: 20vw;
-  height: 25vh;
-  background-image: url(./02.png);
+  height: 30vh;
   background-repeat: no-repeat;
   background-size: contain;
   margin: 3vh;
+}
+.Rasm2 {
+  width: 100%;
+  height: 70%;
+  background-image: url(./02.png);
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+.kururug2 {
+  width: 5vw;
+  height: 5vw;
+  border-radius: 150px;
+  background-image: url(./Kurug2.png);
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+.banner2 div {
+  display: flex;
+  align-items: center;
+  font-size: 1vh;
 }
